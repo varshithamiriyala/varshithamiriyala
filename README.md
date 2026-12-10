@@ -67,7 +67,7 @@ I like understanding how systems fit together, then shaping them into products p
 
 <table>
 <tr>
-<td width="50%"><a href="[https://github.com/varshithamiriyala?tab=repositories](https://github.com/varshithamiriyala/college_sphere)"><img src="assets/project-03.svg" alt="College Sphere" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/varshithamiriyala/college_sphere"><img src="assets/project-03.svg" alt="College Sphere" width="100%" /></a></td>
 <td width="50%"><a href="https://github.com/varshithamiriyala/health-Connect-Ai"><img src="assets/project-04.svg" alt="HealthConnect AI" width="100%" /></a></td>
 </tr>
 <tr>
