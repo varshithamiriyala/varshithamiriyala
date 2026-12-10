@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 56" width="980" height="56">
-<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b4a7d6"/><stop offset="1" stop-color="#b4a7d6" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="0" width="980" height="56" rx="14" fill="#0d1117"/>
-<rect x="14" y="14" width="64" height="28" rx="14" fill="#1a1626" stroke="#7c6bb0"/>
-<text x="46" y="33" text-anchor="middle" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#b4a7d6">◆ 02</text>
-<text x="98" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#f0f6fc">TECH STACK</text>
-<rect x="300" y="27" width="666" height="2" fill="url(#l)"><animate attributeName="width" from="0" to="666" dur="1.4s" fill="freeze"/></rect>
-</svg>
