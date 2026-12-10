@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/varshitha-miriyala-8b500a33a"><img src="assets/connect-linkedin.svg" alt="LinkedIn" width="24%" /></a>
 <a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/connect-github.svg" alt="GitHub repositories" width="24%" /></a>
-<a href="[https://YOUR-PORTFOLIO-LINK.vercel.app](https://portfolio-seven-ebon-oseyn2gqiw.vercel.app/)"><img src="assets/connect-portfolio.svg" alt="Portfolio" width="24%" /></a>
+<a href="https://portfolio-seven-ebon-oseyn2gqiw.vercel.app"><img src="assets/connect-portfolio.svg" alt="Portfolio" width="24%" /></a>
 <a href="mailto:varshithamiriyala28@gmail.com"><img src="assets/connect-email.svg" alt="Email" width="24%" /></a>
 
 <br/><br/>
