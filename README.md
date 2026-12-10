@@ -67,16 +67,16 @@ I like understanding how systems fit together, then shaping them into products p
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-01.svg" alt="PrepMate" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-02.svg" alt="TestNovaAI" width="100%" /></a></td>
+<td width="50%"><a href="[https://github.com/varshithamiriyala?tab=repositories](https://github.com/varshithamiriyala/college_sphere)"><img src="assets/project-03.svg" alt="College Sphere" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/varshithamiriyala/health-Connect-Ai"><img src="assets/project-04.svg" alt="HealthConnect AI" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-03.svg" alt="College Sphere" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-04.svg" alt="HealthConnect AI" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/varshithamiriyala/sales_analysis_dashboard"><img src="assets/project-06.svg" alt="Sales Analysis Dashboard" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/varshithamiriyala/TestNova_AI"><img src="assets/project-02.svg" alt="TestNovaAI" width="100%" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-05.svg" alt="BrandCraft" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-06.svg" alt="Sales Analysis Dashboard" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/varshithamiriyala?tab=repositories"><img src="assets/project-01.svg" alt="PrepMate" width="100%" /></a></td>
 </tr>
 </table>
 
